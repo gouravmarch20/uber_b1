@@ -16,6 +16,6 @@ redisClient.on('error', (err) => {
   console.error('Redis connection error:', err);
 });
 
-// redisClient.connect();
+redisClient.connect();
 
 module.exports = { redisClient };
